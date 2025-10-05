@@ -7,6 +7,7 @@ class FlutterModuleEntry extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    print("Ankit FlutterModuleEntry build");
     return const Home();
   }
 }
